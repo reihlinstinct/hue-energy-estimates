@@ -4,7 +4,7 @@ from pathlib import Path
 import unittest
 
 WORKFLOW = Path(__file__).resolve().parents[1] / '.github/workflows/docs.yml'
-PIN = 'reihlinstinct/repo-checks/actions/privacy@c9a60fadeecab75bde9674e96b3d76a5e2fe6645'
+PIN = 'reihlinstinct/repo-checks/actions/privacy@ff8c2514464e69cb3c08dd02a8469fd29c5f91e6'
 
 
 class PrivacyWorkflowTests(unittest.TestCase):
